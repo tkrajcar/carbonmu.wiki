@@ -19,4 +19,5 @@ This is a list of all of the places CarbonMU core contributions has happened, ot
 * Tigard - Symposium Coffee
 
 ### Washington
+* Seattle - Mayflower Park Hotel
 * Vancouver - Starbucks @ Mill Plain & Chkalov
