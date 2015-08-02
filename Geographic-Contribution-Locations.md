@@ -19,6 +19,9 @@ This is a list of all of the places CarbonMU core contributions has happened, ot
 * Portland - New Relic's lunchroom
 * Tigard - Symposium Coffee
 
+### Vermont
+* Burlington - Main Street Landing
+
 ### Washington
 * Seattle - Mayflower Park Hotel
 * Vancouver - Starbucks @ Mill Plain & Chkalov
