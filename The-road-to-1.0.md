@@ -6,3 +6,5 @@
 * ~~Internationalization~~
 * ~~Gem-ification~~
 * ~~CLI~~
+* Try to see if we can get a MongoDB adapter, to remove the Redis dependency
+
